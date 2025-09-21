@@ -1,2 +1,1 @@
-# Gps05
-Rastreo, seguimiento. 
+https://github.com/gonzalezobdiel/Gps05.git
